@@ -40,27 +40,6 @@ Whether it's a clean React frontend, a Supabase-powered backend, or a quick auto
 
 ---
 
-## 📌 Featured Projects
-
-### 🍳 [Recipe Hub](https://github.com/UrosZdravkovic/recipe-hub)
-React + TypeScript app with Supabase auth, Redux state management, and a favorites system. Styled with Tailwind CSS and Radix UI.
-
-### 📊 [Routine Tracker](https://github.com/UrosZdravkovic/tracker-app)
-Minimalistic learning session tracker with data visualization, built with React, Firebase, and Recharts.
-
-### 🏋️ [Fitness Buddy](https://github.com/UrosZdravkovic/n8n-workflows/tree/main/fitness-agent)
-Side project: Multi-agent Telegram bot for workout & nutrition tracking. Send a photo of your meal → AI analyzes it → logs macros automatically. Built with n8n, Supabase, and OpenAI.
-
----
-
-## 🌱 Currently Learning
-
-- Advanced React patterns & performance optimization
-- TypeScript best practices
-- Improving JavaScript knowledge, getting back to fundamentals
-
----
-
 ## 📫 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/uro%C5%A1-zdravkovi%C4%87/)
